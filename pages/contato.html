@@ -1,0 +1,52 @@
+<!-- Arquivo HTML da página de contato -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Conexão com o arquivo CSS -->
+  <link rel="stylesheet" href="../style.css">
+  <!-- Conexão com o arquivo JavaScript -->
+  <script src="../script.js" defer></script>
+
+  <title>Currículo Online</title>
+</head>
+<body>
+  <!-- Cabeçalho da página -->
+  <header>
+    <h1>Leonardo Silva Santos</h1>
+    <!-- Botão de menu da navegação para dispositivos móveis -->
+    <button id="menu-button">☰</button>
+    <!-- Navegação entre as páginas -->
+    <nav id="menu">
+      <ul>
+        <li><a href="https://leoz2s.github.io/leonardo-silva-santos-curriculo-online-uninter/pages/sobre.html">Sobre Mim</a></li>
+        <li><a href="https://leoz2s.github.io/leonardo-silva-santos-curriculo-online-uninter/pages/formacao.html">Formação</a></li>
+        <li><a href="https://leoz2s.github.io/leonardo-silva-santos-curriculo-online-uninter/pages/portfolio.html">Portfólio</a></li>
+        <li><a href="https://leoz2s.github.io/leonardo-silva-santos-curriculo-online-uninter/pages/contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <!-- Botão alternador de tema claro/escuro -->
+    <button id="theme-button">🌙 Tema Escuro</button>
+  </header>
+  <!-- Conteúdo principal da página -->
+  <main>
+      <h2>Contato</h2>
+      <!-- Formulário -->
+      <form id="formulario">
+          <!-- Campo de Nome -->
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome">
+          <!-- Campo de E-mail -->
+          <label for="email">E-mail:</label>
+          <input type="email" id="email">
+          <!-- Campo de Mensagem -->
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem"></textarea>
+          <!-- Botão de envio do formulário -->
+          <button type="submit">Enviar</button>
+      </form>
+  </main>
+</body>
+</html>
